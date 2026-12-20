@@ -1,7 +1,13 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
+import Navbar from './components/Navbar.vue'
+import HeroSection from './components/HeroSection.vue'
+import AboutSection from './components/AboutSection.vue'
+import SkillsSection from './components/SkillsSection.vue'
 </script>
 
 <template>
-  <HelloWorld />
+  <Navbar />
+  <HeroSection />
+  <AboutSection />
+  <SkillsSection />
 </template>
